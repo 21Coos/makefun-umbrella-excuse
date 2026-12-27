@@ -1,0 +1,8 @@
+![make.fun](https://make.fun/badge/u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1.svg)
+![rank](https://make.fun/badge/u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1/21Coos/makefun-umbrella-excuse/rank.svg)
+![reward](https://make.fun/badge/u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1/21Coos/makefun-umbrella-excuse/reward.svg)
+[make.fun bounty](https://make.fun/bounty/u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1)
+
+# Your Umbrella Broke in the Rain: One Sentence, Its Funniest Excuse
+
+Entry for the make.fun bounty above.
